@@ -1,0 +1,28 @@
+
+[
+    {
+        "question" : "what date is Earth Day celebrated?",
+        "options" : ["April 22", "March 21", "May 1", "June 5"],
+        "answer" : "April 22"
+    },
+    {
+        "question" : "how many Sustainable Development Goals (SDGs) did the UN adopt in 2015?",
+        "options" : ["15", "17", "19", "21"],
+        "answer" : "17"
+    },
+    {
+        "question" : "what does ESG stand for?",
+        "options" : ["Environmental, Social, and Governance", "Economic, Social, and Governance", "Environmental, Safety, and Governance", "Economic, Safety, and Governance"],
+        "answer" : "Environmental, Social, and Governance"
+    },
+    {
+        "question" : "what is greenwashing?",
+        "options" : ["when a company falsely claims to be environmentally friendly", "when a company recycles its waste", "when a company uses renewable energy", "when a company reduces its carbon footprint"],
+        "answer" : "when a company falsely claims to be environmentally friendly"
+    },
+    {
+        "question" : "what is a circular economy?",
+        "options" : ["where goods are only sold within a closed loop", "ensuring materials and products are in use for as long as possible, through reuse, repair, and recycling", "an economy that focuses on recycling at the end of life", "an economy that prioritises profit over sustainability"],
+        "answer" : "ensuring materials and products are in use for as long as possible, through reuse, repair, and recycling"
+    }
+]
