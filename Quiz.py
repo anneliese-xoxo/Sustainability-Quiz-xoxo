@@ -1,4 +1,4 @@
-# Sustainability Quiz
+# Sustainability: Quiz 
 
 import json
 import random
