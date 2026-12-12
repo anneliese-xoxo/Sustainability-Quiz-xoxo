@@ -14,6 +14,7 @@ Table 1 below shows functional requirements
 | F07 | Checks answers                                    |
 | F08 | Provides "Correct!" or "Incorrect" feedback       |
 | F09 | Displays the final score                          |
+
 **Table 1. Functional requirement overview**
 
 ## User Guide
