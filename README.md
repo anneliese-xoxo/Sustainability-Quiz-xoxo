@@ -1,5 +1,6 @@
 # Sustainability-Quiz-xoxo
 Multiple choice sustainability quiz demonstrating Python functions and modular programming :)
+
 ## Requirements
 Table 1 below shows functional requirements
 | ID  | Function                                          | 
@@ -17,3 +18,6 @@ Table 1 below shows functional requirements
 
 ## User Guide
 <img width="719" height="378" alt="image" src="https://github.com/user-attachments/assets/699e384a-d30b-4350-84aa-bc2b6d3e0bc1" />
+**Figure 1. Question guide**
+
+Thank you for taking this quiz!
