@@ -17,8 +17,8 @@
     },
     {
         "question" : "what is greenwashing?",
-        "options" : ["when a company falsely claims to be environmentally friendly", "when a company recycles its waste", "when a company uses renewable energy", "when a company reduces its carbon footprint"],
-        "answer" : "when a company falsely claims to be environmentally friendly"
+        "options" : ["false claims to be environmentally friendly", "this is when companies recycle their waste", "this is the use of renewable energy", "this is when companies reduce their carbon footprint"],
+        "answer" : "false claims to be environmentally friendly"
     },
     {
         "question" : "what is a circular economy?",
